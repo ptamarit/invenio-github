@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 #
 # This file is part of Invenio.
-# Copyright (C) 2023-2025 CERN.
+# Copyright (C) 2023-2026 CERN.
 # Copyright (C) 2024-2026 Graz University of Technology.
 #
 # Invenio is free software; you can redistribute it
@@ -27,6 +27,6 @@
 
 from .ext import InvenioGitHub
 
-__version__ = "7.1.2"
+__version__ = "7.2.0"
 
 __all__ = ("__version__", "InvenioGitHub")

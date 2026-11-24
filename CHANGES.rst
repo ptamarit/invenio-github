@@ -1,6 +1,6 @@
 ..
     This file is part of Invenio.
-    Copyright (C) 2016-2025 CERN.
+    Copyright (C) 2016-2026 CERN.
     Copyright (C) 2024-2026 Graz University of Technology.
 
     Invenio is free software; you can redistribute it
@@ -25,6 +25,10 @@
 
 Changes
 =======
+
+Version v7.2.0 (released 2026-11-24)
+
+- chore(setup): bump dependencies
 
 Version v7.1.2 (released 2026-08-04)
 
